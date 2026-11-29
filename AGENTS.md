@@ -33,3 +33,5 @@ solution domain).
 CI: `.github/workflows/observe-ci.yml` (PRs + main). Releases: see `RELEASING.md`
 (repo-wide `v<semver>` tags — SPM cannot resolve per-library tags; the version constant in
 `observe/Sources/Sdk.swift` must match the tag).
+
+Shared lint: `scripts/lint-shared.sh` runs Corbado's shared lint (`corbado/shared-lint`). Run it once after cloning: it activates the pre-commit hook in `.githooks/`, which checks what you commit. CI runs it too and only reports pass or fail; run the script for the details and fix what it lists.
