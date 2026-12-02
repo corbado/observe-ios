@@ -17,16 +17,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The lint pinned (same PIN as scripts/lint-shared.sh), the rules (data) from main.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: corbado/shared-lint
           ref: 15b590b93165bd6453eb5819ca40ca8031a85f32
           token: ${{ secrets.SHARED_LINT_READ_TOKEN }}
           persist-credentials: false
           path: .shared-lint
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: corbado/shared-lint
           token: ${{ secrets.SHARED_LINT_READ_TOKEN }}
